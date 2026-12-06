@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="415" height="230" viewBox="0 0 415 230">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#d946ef"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="415" height="230" rx="12"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, -apple-system, 'Helvetica Neue', sans-serif; }
+    .t { font-size: 18px; font-weight: 700; fill: url(#g); }
+    .l { font-size: 14px; fill: #a1a1aa; }
+    .v { font-size: 14px; font-weight: 700; fill: #e4e4e7; }
+    .d { font-size: 13px; fill: #a1a1aa; }
+    .f { opacity: 0; animation: in .5s ease-out forwards; }
+    @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  </style>
+  <rect x="0.5" y="0.5" width="414" height="229" rx="12" fill="#0a0a0f" stroke="#2a1f3d"/>
+  <rect width="415" height="3" fill="url(#g)" clip-path="url(#c)"/>
+  <text x="25" y="40" class="t">GitHub stats</text>
+  <g class="f" style="animation-delay:150ms"><circle cx="31" cy="70" r="4" fill="url(#g)"/><text x="45" y="75" class="l">Contributions (all time)</text><text x="390" y="75" class="v" text-anchor="end">1.6k</text></g>
+  <g class="f" style="animation-delay:270ms"><circle cx="31" cy="95" r="4" fill="url(#g)"/><text x="45" y="100" class="l">Contributions (last year)</text><text x="390" y="100" class="v" text-anchor="end">1.4k</text></g>
+  <g class="f" style="animation-delay:390ms"><circle cx="31" cy="120" r="4" fill="url(#g)"/><text x="45" y="125" class="l">Commits (last year)</text><text x="390" y="125" class="v" text-anchor="end">281</text></g>
+  <g class="f" style="animation-delay:510ms"><circle cx="31" cy="145" r="4" fill="url(#g)"/><text x="45" y="150" class="l">Pull requests</text><text x="390" y="150" class="v" text-anchor="end">5</text></g>
+  <g class="f" style="animation-delay:630ms"><circle cx="31" cy="170" r="4" fill="url(#g)"/><text x="45" y="175" class="l">Public repositories</text><text x="390" y="175" class="v" text-anchor="end">25</text></g>
+  <g class="f" style="animation-delay:750ms"><circle cx="31" cy="195" r="4" fill="url(#g)"/><text x="45" y="200" class="l">Stars earned</text><text x="390" y="200" class="v" text-anchor="end">4</text></g>
+  <text x="390" y="40" class="d" text-anchor="end">since 2020</text>
+
+</svg>

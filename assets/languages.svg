@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="230" viewBox="0 0 360 230">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#d946ef"/>
+    </linearGradient>
+    <clipPath id="c"><rect width="360" height="230" rx="12"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, -apple-system, 'Helvetica Neue', sans-serif; }
+    .t { font-size: 18px; font-weight: 700; fill: url(#g); }
+    .l { font-size: 14px; fill: #a1a1aa; }
+    .v { font-size: 14px; font-weight: 700; fill: #e4e4e7; }
+    .d { font-size: 13px; fill: #a1a1aa; }
+    .f { opacity: 0; animation: in .5s ease-out forwards; }
+    @keyframes in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; transform: none; } }
+    @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  </style>
+  <rect x="0.5" y="0.5" width="359" height="229" rx="12" fill="#0a0a0f" stroke="#2a1f3d"/>
+  <rect width="360" height="3" fill="url(#g)" clip-path="url(#c)"/>
+  <text x="25" y="40" class="t">Most used languages</text>
+  <clipPath id="bar"><rect x="25" y="58" width="310" height="10" rx="5"/></clipPath>
+  <g clip-path="url(#bar)" style="transform-origin:25px 0;animation:grow .9s ease-out">
+    <rect x="25.00" y="58" width="109.41" height="10" fill="#3572A5"/>
+    <rect x="133.91" y="58" width="60.08" height="10" fill="#3178c6"/>
+    <rect x="193.49" y="58" width="29.31" height="10" fill="#dea584"/>
+    <rect x="222.30" y="58" width="27.96" height="10" fill="#555555"/>
+    <rect x="249.75" y="58" width="26.55" height="10" fill="#00B4AB"/>
+    <rect x="275.80" y="58" width="24.65" height="10" fill="#F05138"/>
+    <rect x="299.94" y="58" width="18.84" height="10" fill="#44a51c"/>
+    <rect x="318.29" y="58" width="17.21" height="10" fill="#89e051"/>
+  </g>
+  <g class="f" style="animation-delay:300ms"><circle cx="30" cy="94" r="5" fill="#3572A5"/><text x="41" y="98" class="v">Python</text><text x="170" y="98" class="d" text-anchor="end">35.1%</text></g>
+  <g class="f" style="animation-delay:390ms"><circle cx="190" cy="94" r="5" fill="#3178c6"/><text x="201" y="98" class="v">TypeScript</text><text x="330" y="98" class="d" text-anchor="end">19.2%</text></g>
+  <g class="f" style="animation-delay:480ms"><circle cx="30" cy="120" r="5" fill="#dea584"/><text x="41" y="124" class="v">Rust</text><text x="170" y="124" class="d" text-anchor="end">9.3%</text></g>
+  <g class="f" style="animation-delay:570ms"><circle cx="190" cy="120" r="5" fill="#555555"/><text x="201" y="124" class="v">C</text><text x="330" y="124" class="d" text-anchor="end">8.9%</text></g>
+  <g class="f" style="animation-delay:660ms"><circle cx="30" cy="146" r="5" fill="#00B4AB"/><text x="41" y="150" class="v">Dart</text><text x="170" y="150" class="d" text-anchor="end">8.4%</text></g>
+  <g class="f" style="animation-delay:750ms"><circle cx="190" cy="146" r="5" fill="#F05138"/><text x="201" y="150" class="v">Swift</text><text x="330" y="150" class="d" text-anchor="end">7.8%</text></g>
+  <g class="f" style="animation-delay:840ms"><circle cx="30" cy="172" r="5" fill="#44a51c"/><text x="41" y="176" class="v">QML</text><text x="170" y="176" class="d" text-anchor="end">5.9%</text></g>
+  <g class="f" style="animation-delay:930ms"><circle cx="190" cy="172" r="5" fill="#89e051"/><text x="201" y="176" class="v">Shell</text><text x="330" y="176" class="d" text-anchor="end">5.4%</text></g>
+
+</svg>
