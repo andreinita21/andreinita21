@@ -18,8 +18,8 @@
   <rect x="0.5" y="0.5" width="414" height="229" rx="12" fill="#0a0a0f" stroke="#2a1f3d"/>
   <rect width="415" height="3" fill="url(#g)" clip-path="url(#c)"/>
   <text x="25" y="40" class="t">GitHub stats</text>
-  <g class="f" style="animation-delay:150ms"><circle cx="31" cy="70" r="4" fill="url(#g)"/><text x="45" y="75" class="l">Contributions (all time)</text><text x="390" y="75" class="v" text-anchor="end">1.6k</text></g>
-  <g class="f" style="animation-delay:270ms"><circle cx="31" cy="95" r="4" fill="url(#g)"/><text x="45" y="100" class="l">Contributions (last year)</text><text x="390" y="100" class="v" text-anchor="end">1.4k</text></g>
+  <g class="f" style="animation-delay:150ms"><circle cx="31" cy="70" r="4" fill="url(#g)"/><text x="45" y="75" class="l">Contributions (all time)</text><text x="390" y="75" class="v" text-anchor="end">1.8k</text></g>
+  <g class="f" style="animation-delay:270ms"><circle cx="31" cy="95" r="4" fill="url(#g)"/><text x="45" y="100" class="l">Contributions (last year)</text><text x="390" y="100" class="v" text-anchor="end">1.7k</text></g>
   <g class="f" style="animation-delay:390ms"><circle cx="31" cy="120" r="4" fill="url(#g)"/><text x="45" y="125" class="l">Commits (last year)</text><text x="390" y="125" class="v" text-anchor="end">281</text></g>
   <g class="f" style="animation-delay:510ms"><circle cx="31" cy="145" r="4" fill="url(#g)"/><text x="45" y="150" class="l">Pull requests</text><text x="390" y="150" class="v" text-anchor="end">5</text></g>
   <g class="f" style="animation-delay:630ms"><circle cx="31" cy="170" r="4" fill="url(#g)"/><text x="45" y="175" class="l">Public repositories</text><text x="390" y="175" class="v" text-anchor="end">26</text></g>
